@@ -33,9 +33,8 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 ### Sun, Dec 9 - Symposium
 
-- 09:00 Registration opens
-- 10:00 Symposium starts
-- 18:00 Reception party
+- 9:00 Registration opens
+- 10:00-18:00 Symposium
 
 #### Mon-Fri, Dec 10-15 - Hackathon
 
