@@ -43,4 +43,4 @@ Feel free to use this to meet people or ask anything to the organizers.
 
 #### Sat, Dec 16 - Writethon
 
-- 09:00 Write up a [draft paper](http://tinyurl.com/bh18draft)
+- 09:00-12:00 Write up a [draft paper](http://tinyurl.com/bh18draft)
