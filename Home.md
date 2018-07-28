@@ -2,15 +2,7 @@ Welcome to the BioHackathon 2017 Wiki.
 
 ## Hackathon info
 
-Use the [mailing list](http://groups.google.com/group/biohackathon) or [bh18.slack.com](https://bh18.slack.com) to contact the organizers.
-
-## Slack
-
-We've set up a slack team for the BioHackathon 2018. You will get an invitation to the team by sending your email from the link below.
-
-* https://goo.gl/forms/xxxxxxxxxxxxx
-
-Feel free to use this to meet people or ask anything to the organizers.
+Use the [mailing list](http://groups.google.com/group/biohackathon) to contact the organizers.
 
 ## Summary
 
