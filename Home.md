@@ -36,10 +36,10 @@ Feel free to use this to meet people or ask anything to the organizers.
 - 9:00 Registration opens
 - 10:00-18:00 Symposium
 
-#### Mon-Fri, Dec 10-15 - Hackathon
+### Mon-Fri, Dec 10-15 - Hackathon
 
 - 10:00-18:00 Hackathon
 
-#### Sat, Dec 16 - Writethon
+### Sat, Dec 16 - Writethon
 
 - 09:00-12:00 Write up a [draft paper](http://tinyurl.com/bh18draft)
