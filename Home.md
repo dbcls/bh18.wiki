@@ -1,4 +1,4 @@
-Welcome to the BioHackathon 2017 Wiki.
+Welcome to the BioHackathon 2018 Wiki.
 
 ## Hackathon info
 
