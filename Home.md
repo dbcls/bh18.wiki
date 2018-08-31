@@ -9,7 +9,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 * [BH18 topics](http://tinyurl.com/bh18topics)
 * [BH18 wrap up](http://tinyurl.com/bh18final)
 * [BH18 award](http://tinyurl.com/bh18special)
-* [BH18 paper](https://tinyurl.com/bh18-writethon)
+* [BH18 paper](https://tinyurl.com/bh18writethon)
 * [BH18 comments](http://tinyurl.com/bh18comments)
 
 ## Projects
