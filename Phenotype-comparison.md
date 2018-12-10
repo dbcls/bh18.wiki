@@ -13,7 +13,7 @@
   * https://monarchinitiative.org/page/phenogrid
   ![](https://pbs.twimg.com/media/DO3XLEqUEAEri8C.jpg)
 
-# Use cases
+## Use cases
 
 * between-databases comparison: detecting inconsistent association of gene/diseases to HPO terms 
 * within-database comparison: detecting structure in HPO term usage    
