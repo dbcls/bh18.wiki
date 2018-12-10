@@ -14,7 +14,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 ## Projects
 
-- Create your project page on this wiki and put a link here
+- [Nanbyo-linking](Nanbyo-linking)
 
 ## Schedule at a glance
 
