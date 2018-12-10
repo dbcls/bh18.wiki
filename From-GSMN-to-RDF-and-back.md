@@ -50,3 +50,33 @@ WHERE
   }
 } GROUP BY ?protein ?rhea
 ```
+
+```sparql
+PREFIX up:<http://purl.uniprot.org/core/> 
+PREFIX taxon:<http://purl.uniprot.org/taxonomy/> 
+PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rh:<http://rdf.rhea-db.org/>
+SELECT 
+  ?protein 
+  ?rhea
+  ?chebi
+  ?reactionSide
+  ?coefficient
+WHERE
+{
+  <http://purl.uniprot.org/uniprot/P27786> up:organism taxon:10090 ;
+           up:reviewed true ;
+           up:annotation/up:catalyticActivity/up:catalyzedReaction ?rhea .
+#ask the rhea sparql endpoint to answer this subquery
+  SERVICE <https://sparql.rhea-db.org/sparql> {
+  	?rhea rh:status ?rheaStatus ;
+          rh:equation ?rheaEquation ;
+          rh:side ?reactionSide . # we wanted the reaction side
+    ?reactionSide rh:contains ?participant .
+    ?participant rh:compound ?compound ;
+                 rh:coefficient ?coefficient . #stoichiometric coefficient
+    ?compound rh:chebi ?chebi . # small molecules only
+  }
+}
+```
