@@ -25,3 +25,7 @@ Learning SPARQL
 ## GlyTouCan WURCS batch
 ### members: Nobuyuki, Daisuke, Masaaki
 [Document](https://docs.google.com/document/d/10KNYrMqvsmJzbbXuLCA8pcCoO6Qg1h-vO5kIMrXDOQc/edit?usp=sharing)
+
+## Pathway visualization
+### members: Akase
+HEKの糖鎖合成経路の整理
