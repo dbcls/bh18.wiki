@@ -22,7 +22,7 @@ Pathwayページの更新(説明文追加)
 ### members: Hosoda
 Learning SPARQL
 
-## GlyTouCan WURCS batch
+## GlyTouCan new registration flow
 ### members: Nobuyuki, Daisuke, Masaaki
 [Document](https://docs.google.com/document/d/10KNYrMqvsmJzbbXuLCA8pcCoO6Qg1h-vO5kIMrXDOQc/edit?usp=sharing)
 
