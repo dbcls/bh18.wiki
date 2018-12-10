@@ -51,6 +51,9 @@ WHERE
 } GROUP BY ?protein ?rhea
 ```
 
+This adds the coefficient (stoichemistry) to the query result. 
+This is important to balance flux.
+
 ```sparql
 PREFIX up:<http://purl.uniprot.org/core/> 
 PREFIX taxon:<http://purl.uniprot.org/taxonomy/> 
