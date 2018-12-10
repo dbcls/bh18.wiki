@@ -10,6 +10,6 @@ https://docs.google.com/document/d/1BrJYApnHJOJ2VCY3FGlr_A3glyVvrIHCm6mLgXhUoiw/
 <br>
 Renji(12/10 now): 糖鎖構造JSON の変更。 DrawRINGS2内での、JSONパースとデータ構造変換
 
-## GlyCosmos Parhways
+## GlyCosmos Pathways
 ### members: Tamiko
 Pathwayページの更新(説明文追加)
