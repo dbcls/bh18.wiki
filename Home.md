@@ -15,6 +15,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 ## Projects
 
 - [Linking of Japanese Nanbyo (rare diseases) ministry guidelines to standardised disease vocabularies](Nanbyo-linking)
+- [Phenotype comparison](Phenotype-comparison)
 
 ## Schedule at a glance
 
