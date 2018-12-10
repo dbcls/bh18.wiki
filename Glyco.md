@@ -13,3 +13,7 @@ Renji(12/10 now): 糖鎖構造JSON の変更。 DrawRINGS2内での、JSONパー
 ## GlyCosmos Pathways
 ### members: Tamiko
 Pathwayページの更新(説明文追加)
+
+## Making MCAW RDF 
+### members: Hosoda
+Learning SPARQL
