@@ -6,4 +6,6 @@
 
 ## Glycan visualization
 ### members: Renji, Tsuchiya
+https://docs.google.com/document/d/1BrJYApnHJOJ2VCY3FGlr_A3glyVvrIHCm6mLgXhUoiw/edit?usp=sharing
+Renji(12/10 now): 糖鎖構造JSON の変更。 DrawRINGS2内での、JSONパースとデータ構造変換
 A
