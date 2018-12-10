@@ -21,3 +21,7 @@ Pathwayページの更新(説明文追加)
 ## Making MCAW RDF 
 ### members: Hosoda
 Learning SPARQL
+
+## GlyTouCan WURCS batch
+### members: Nobuyuki, Daisuke, Masaaki
+[Document](https://docs.google.com/document/d/10KNYrMqvsmJzbbXuLCA8pcCoO6Qg1h-vO5kIMrXDOQc/edit?usp=sharing)
