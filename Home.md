@@ -16,7 +16,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 - [Linking of Japanese Nanbyo (rare diseases) ministry guidelines to standardised disease vocabularies](Nanbyo-linking)
 - [Phenotype comparison](Phenotype-comparison)
-- [Executable BioRuby documents](bioruby-exedoc)
+- [Executable BioRuby documents](Executable-BioRuby-documents)
 - [[NBDC "Togo Site"]]
 
 ## Schedule at a glance
