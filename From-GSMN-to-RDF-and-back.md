@@ -68,15 +68,17 @@ WHERE
   <http://purl.uniprot.org/uniprot/P27786> up:organism taxon:10090 ;
            up:reviewed true ;
            up:annotation/up:catalyticActivity/up:catalyzedReaction ?rhea .
-#ask the rhea sparql endpoint to answer this subquery
   SERVICE <https://sparql.rhea-db.org/sparql> {
   	?rhea rh:status ?rheaStatus ;
           rh:equation ?rheaEquation ;
-          rh:side ?reactionSide . # we wanted the reaction side
-    ?reactionSide rh:contains ?participant .
-    ?participant rh:compound ?compound ;
-                 rh:coefficient ?coefficient . #stoichiometric coefficient
-    ?compound rh:chebi ?chebi . # small molecules only
+          rh:side ?reactionSide .
+    ?reactionSide ?contains ?participant .
+    ?contains rdfs:subPropertyOf rh:contains ;
+          rh:coefficient ?coefficient .
+    
+    ?participant rh:compound ?compound .
+                
+    ?compound rh:chebi ?chebi .
   }
 }
 ```
