@@ -2,11 +2,11 @@
 
 In this project we want to figure it out how the FAIR principles apply to software, i.e., applications and tools, and how the FAIR metrics should be interpreted for this case. We want to find answers to the following questions:
 
-* What is the scope we want to cover? Could/Should all sort of software be FAIR? We could consider here research software, programming languages, web services, commercial software, etc.
-* What FAIR principles can be directly adopted?
-* What FAIR principles should be adapted and how?
-* Anything on the principles that should be dismissed?
-* What should be added to the principles for the software case?
+* Question 1. What is the scope we want to cover? Could/Should all sort of software be FAIR? We could consider here research software, programming languages, web services, commercial software, etc.
+* Question 2. What FAIR principles can be directly adopted?
+* Question 3. What FAIR principles should be adapted and how?
+* Question 4. Anything on the principles that should be dismissed?
+* Question 5. What should be added to the principles for the software case?
 
 # Background
 
@@ -41,7 +41,26 @@ Citation: Jiménez RC, Kuzak M, Alhamdoosh M et al. Four simple recommendations 
 
 # BioHackathon
 
+## Community role on FAIR principles
+FAIR principles rely on community agreements; therefore, a community should be created and define what FAIR principles apply to it and what stadards are required. The FAIR evaluation tool (under developement during this BioHackathon), will allow communities to register, select those principles that apply to them, and point to their standards validation services. 
+
+The FAIR evaluation tool will assess resources against those principles selected by a community. In this sense, resources will not be universally FAIR but FAIR according to a registered community.
+
+## Our community scope
+
+Research software accross multiples sciences, using the Life Sciences domain as an initial example. We will need to assess later whether a community per science is advisable/required. Research software in this context could be open source or not, desktop or web service, freely available or via memmbership or payment. The main condition is that it has been developed targetting problems pertaining to a particular science domain.
+
+Why? Reproducibility is crucial for sciences therefore, required metadata for research software might differ (be more strict) from commercial stadards where software can be seen more as product than a supporting scientific object.
+
 ## Alignment to FAIR principles
+### Findability
+#### F1. (Meta)data are assigned a globally unique and persistent identifier
+* Metadata
+Because of A2 "metadata should be accessible even when the data is no longer availabe", you should register your software, i.e., data in this case, somewhere else. There are some possibilities here, for instance:
+* Use a DOI provider so you automatically get metadata via content negotiation; you will not be able to decide which metadata is provided though
+* Use Zenodo to link to a GitHub repository for a particular release, it will automatically add some metadata as schem.org markup on their web pages, you have no control on the metadata provided. It will also assign a DOI to your software so you will also get that metadata
+* Register your software in a specialized registry agreed by your community so the metadata will be agreed on
+* Provide metadata together with your data and document it in a policy page
 
 ## Assessment against metrics
 
