@@ -8,6 +8,18 @@ In this project we want to figure it out how the FAIR principles apply to softwa
 * Question 4. Anything on the principles that should be dismissed?
 * Question 5. What should be added to the principles for the software case?
 
+TOC
+* [Background](#background)
+  - [4 simple recommendations for open source software  (4OSS)](#4-simple-recommendations-for-open-source-software--4oss)
+  - [10 Top FAIR things for software](#10-top-fair-things-for-software)
+* [BioHackathon](#biohackathon)
+  - [Community role on FAIR principles](#community-role-on-fair-principles)
+  - [Scope](#scope)
+  - [Alignment to FAIR principles](#alignment-to-fair-principles)
+    - [Findability](#findability)
+      - [F1. (Meta)data are assigned a globally unique and persistent identifier](#f1-metadata-are-assigned-a-globally-unique-and-persistent-identifier)
+  - [Assessment against metrics](#assessment-against-metrics)
+
 # Background
 
 ## 4 simple recommendations for open source software  (4OSS)
@@ -46,7 +58,7 @@ FAIR principles rely on community agreements; therefore, a community should be c
 
 The FAIR evaluation tool will assess resources against those principles selected by a community. In this sense, resources will not be universally FAIR but FAIR according to a registered community.
 
-## Our community scope
+## Scope
 
 Research software accross multiples sciences, using the Life Sciences domain as an initial example. We will need to assess later whether a community per science is advisable/required. Research software in this context could be open source or not, desktop or web service, freely available or via memmbership or payment. The main condition is that it has been developed targetting problems pertaining to a particular science domain.
 
@@ -65,8 +77,8 @@ Because of A2 "metadata should be accessible even when the data is no longer ava
   - Register (so far for free) a PURL for your organization/team/group/your software and create an entry for the software you are describing
   - Use a URL; as far as that domain is alive, it will be unique and "persistence"
 * Metadata and data
-  - **Always** provide a web page explaining your policy regading globality, unicity and persistence for your metadata and data identifiers. If you are using an external place for your metadata, you should link to their policy, for your data identifier you will have to provide your data
-  - **Always** provide a link to a page explaining the schema behind your identifiers, you can use FAIRsharing for this purpose
+  - Provide a web page explaining your policy regading globality, unicity and persistence for your metadata and data identifiers. If you are using an external place for your metadata, you should link to their policy, for your data identifier you will have to provide your data
+  - Provide a link to a page explaining the schema behind your identifiers (so you show you are aware of it and its implications), you can use FAIRsharing for this purpose
 
 
 ## Assessment against metrics
