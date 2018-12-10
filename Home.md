@@ -14,7 +14,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 ## Projects
 
-- [Nanbyo-linking](Nanbyo-linking)
+- [Linking of Japanese Nanbyo (rare diseases) ministry guidelines to standardised disease vocabularies](Nanbyo-linking)
 
 ## Schedule at a glance
 
