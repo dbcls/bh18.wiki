@@ -57,10 +57,17 @@ Why? Reproducibility is crucial for sciences therefore, required metadata for re
 #### F1. (Meta)data are assigned a globally unique and persistent identifier
 * Metadata
 Because of A2 "metadata should be accessible even when the data is no longer availabe", you should register your software, i.e., data in this case, somewhere else. There are some possibilities here, for instance:
-* Use a DOI provider so you automatically get metadata via content negotiation; you will not be able to decide which metadata is provided though
-* Use Zenodo to link to a GitHub repository for a particular release, it will automatically add some metadata as schem.org markup on their web pages, you have no control on the metadata provided. It will also assign a DOI to your software so you will also get that metadata
-* Register your software in a specialized registry agreed by your community so the metadata will be agreed on
-* Provide metadata together with your data and document it in a policy page
+  - Use a DOI provider so you automatically get metadata via content negotiation; you will not be able to decide which metadata is provided though, your metadata identifier will be that DOI
+  - Use Zenodo to link to a GitHub repository for a particular release, it will automatically add some metadata as schem.org markup on their web pages, you have no control on the metadata provided. It will also assign a DOI to your software so you will also get that metadata, still your metadata identifier will be that DOI
+  - Register your software in a specialized registry agreed by your community so the metadata will be that one also agreed on, your metadata identifier will be provided by the chosen registry
+  - Provide metadata together with your data together
+* Data
+  - Register (so far for free) a PURL for your organization/team/group/your software and create an entry for the software you are describing
+  - Use a URL; as far as that domain is alive, it will be unique and "persistence"
+* Metadata and data
+  - **Always** provide a web page explaining your policy regading globality, unicity and persistence for your metadata and data identifiers. If you are using an external place for your metadata, you should link to their policy, for your data identifier you will have to provide your data
+  - **Always** provide a link to a page explaining the schema behind your identifiers, you can use FAIRsharing for this purpose
+
 
 ## Assessment against metrics
 
