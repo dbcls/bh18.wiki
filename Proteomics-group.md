@@ -7,7 +7,7 @@ Members: Susumu Goto, Yuki Moriya, Shin Kawano, Akiyasu C. Yoshizawa, Tsuyoshi T
 # Analysis protocol
 **Human reference protein (peptide) database construction**
 
-* Swiss-Prot database with all variations (1). -> Replace with UniProt?
+* Swiss-Prot database with all variations (1). -> Replace with UniProt -> Swiss-Prot-all is enough in case of human?
 * Human lung cancer cell line data (KERO): Create protein sequence data from KERO vcf and Ensembl (2).
   * Currently by AnnoVar -> probably better be replaced by VEP (in correspondence with TogoVar).
 * Japanese and ExAC variation data (TogoVar): Create protein sequence data from TogoVar vcf and Ensembl by VEP (3).
@@ -18,8 +18,11 @@ Members: Susumu Goto, Yuki Moriya, Shin Kawano, Akiyasu C. Yoshizawa, Tsuyoshi T
   * Lys-C: [K]|*
   * Arg-N: *|[R]
 
-**Yeast reference protein (peptide) database construction**
-* 
+**Yeast and other species**
+
+* Create a reference protein database sample by sample using genome sequence.
+* UniProt in case of yeast?
+
 
 Data structure:
 
