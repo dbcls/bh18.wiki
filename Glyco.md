@@ -39,7 +39,7 @@ HEKの糖鎖合成経路の整理
 * http://wurcs-wg.org/tool/converter/glycoct/wurcs.json?glycoct=RES%0d%0a1b%3aa-dara-HEX-2%3a6%7c2%3aketo%0d%0a2b%3aa-dglc-HEX-1%3a5%0d%0aLIN%0d%0a1%3a1o%283%2b1%292d
 
 ### GlycomeAtlasのLinearCodeのWURCS化
-WURCSに変換してGlyTouCanからAccession numberを得ることに成功した。
+WURCSに変換してGlyTouCanからAccession numberを得ることに成功した.
 [Document](https://docs.google.com/spreadsheets/d/1Ktq4YPZfj94yhrgALKGFBjKo6bZJ1TaozxARm9v8bHg/edit?usp=sharing)
 
 * GlycanFormatConverterのAPI化
