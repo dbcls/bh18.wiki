@@ -41,3 +41,19 @@ HEKの糖鎖合成経路の整理
 ### GlycomeAtlasのLinearCodeのWURCS化
 WURCSに変換してGlyTouCanからAccession numberを得ることに成功した。
 [Document](https://docs.google.com/spreadsheets/d/1Ktq4YPZfj94yhrgALKGFBjKo6bZJ1TaozxARm9v8bHg/edit?usp=sharing)
+
+## WURCSFrameworkの問題FIX
+## members: Miura
+https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.
+
+## composition to WURCS/GlyTouCanID
+### members: Miura, Kinoshita, Yamada, add members
+
+https://docs.google.com/document/d/1_pwr6FnU1gZ0ycP6KuhcMErXxK19YAquLEg4GZQd6lY/edit?usp=sharing
+pythonのプログラムを活用する形で良いという話が出ている.
+
+## WURCS validator
+### members: Miura, Yamada
+
+https://gitlab.com/glycosmos/miura-problems/issues/14
+https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
