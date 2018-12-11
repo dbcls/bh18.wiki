@@ -13,6 +13,10 @@ Renji(12/10 now): 糖鎖構造JSON の変更。 DrawRINGS2内での、JSONパー
 user -> Webサーバ(ｓｖｇ converter) -> Webサーバ(glycan format converter)
 <br>
 user <- Webサーバ(ｓｖｇ converter) <- Webサーバ(glycan format converter)???
+<br>
+###  12/11: JSONをパースする処理の実装と、それに伴うJSONの構成の改善
+* Glycan compositionのJSON案の作成
+
 
 ## GlyCosmos Pathways
 ### members: Tamiko
@@ -29,3 +33,5 @@ Learning SPARQL
 ## Pathway visualization
 ### members: Akase
 HEKの糖鎖合成経路の整理
+## Convertion tool
+### members: Tsuchiya
