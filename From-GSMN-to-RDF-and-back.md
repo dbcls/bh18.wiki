@@ -100,7 +100,7 @@ SELECT
     ?coefficient
     ?location
 WHERE{
-    ?protein up:organism        taxon:$ncbi_taxid ;
+    ?protein up:organism        taxon:10090 ;
              up:reviewed        true ;
              up:annotation/up:catalyticActivity/up:catalyzedReaction ?rhea .
     SERVICE <https://sparql.rhea-db.org/sparql> {
