@@ -5,9 +5,8 @@ Lead: Susumu Goto
 Members: Susumu Goto, Yuki Moriya, Shin Kawano, Akiyasu C. Yoshizawa, Tsuyoshi Tabata, Yu Watanabe, Tomoyo Takami, Satoshi Tanaka, Masaki Murase 
 
 # Analysis protocol
-**Human cell line data**
+**Human reference protein (peptide) database construction**
 
-Reference protein (peptide) database construction.
 * Swiss-Prot database with all variations (1). -> Replace with UniProt?
 * Human lung cancer cell line data (KERO): Create protein sequence data from KERO vcf and Ensembl (2).
   * Currently by AnnoVar -> probably better be replaced by VEP (in correspondence with TogoVar).
@@ -18,6 +17,9 @@ Reference protein (peptide) database construction.
   * Trypsin/P: [KR]|*
   * Lys-C: [K]|*
   * Arg-N: *|[R]
+
+**Yeast reference protein (peptide) database construction**
+* 
 
 Data structure:
 
