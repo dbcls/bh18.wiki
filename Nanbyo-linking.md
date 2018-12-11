@@ -1,4 +1,4 @@
-# Linking of Japanese Nanbyo (rare diseases) ministry guidelines to standardised disease vocabularies
+# Linking of Nanbyo (rare diseases) guidelines to existing disease vocabularies
 
 
 # Phenotype comparison/visualization literature
