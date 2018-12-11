@@ -85,7 +85,7 @@ WHERE
   }
 }
 ```
-To be run from the UniProt website:
+To be run from the UniProt website: https://sparql.uniprot.org/
 ```sparql
 PREFIX up:<http://purl.uniprot.org/core/> 
 PREFIX taxon:<http://purl.uniprot.org/taxonomy/> 
