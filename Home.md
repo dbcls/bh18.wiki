@@ -6,11 +6,12 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 ## Summary
 
-* [BH18 topics](http://tinyurl.com/bh18topics)
-* [BH18 wrap up](http://tinyurl.com/bh18final)
-* [BH18 award](http://tinyurl.com/bh18special)
-* [BH18 paper](https://tinyurl.com/bh18writethon)
-* [BH18 comments](http://tinyurl.com/bh18comments)
+* [BH18 Topics](http://tinyurl.com/bh18topics)
+* [BH18 Ruby](http://tinyurl.com/bh18ruby)
+* [BH18 Tuesday wrap up](http://tinyurl.com/bh18tue)
+* [BH18 Final wrap up](http://tinyurl.com/bh18final)
+* [BH18 Paper](https://tinyurl.com/bh18writethon)
+* [BH18 Comments](http://tinyurl.com/bh18comments)
 
 ## Projects
 
