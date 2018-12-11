@@ -18,8 +18,7 @@ To be prepared:
 
 ## Projects
 
-- [Linking of Japanese Nanbyo (rare diseases) ministry guidelines to standardised disease vocabularies](Nanbyo-linking)
-- [Phenotype comparison](Phenotype-comparison)
+- [Linking of Nanbyo (rare diseases) guidelines to existing disease vocabularies](Nanbyo-linking)
 - [Executable BioRuby documents](Executable-BioRuby-documents)
 - [[NBDC "Togo Site"]]
 - [[AgroLD]]
