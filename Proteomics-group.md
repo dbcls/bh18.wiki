@@ -4,7 +4,7 @@ Lead: Susumu Goto
 
 Members: Susumu Goto, Yuki Moriya, Shin Kawano, Akiyasu C. Yoshizawa, Tsuyoshi Tabata, Yu Watanabe, Tomoyo Takami, Satoshi Tanaka, Masaki Murase 
 
-### # Analysis protocol
+### Analysis protocol
 **Human reference protein (peptide) database construction**
 
 * Swiss-Prot database with all variations (1). -> Replace with UniProt -> Swiss-Prot-all is enough in case of human?
