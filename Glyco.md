@@ -15,7 +15,7 @@ user -> Webサーバ(ｓｖｇ converter) -> Webサーバ(glycan format converte
 user <- Webサーバ(ｓｖｇ converter) <- Webサーバ(glycan format converter)???
 <br>
 * 12/11: JSONをパースする処理の実装と、それに伴うJSONの構成の改善
-* * Glycan compositionのJSON案の作成
+ * Glycan compositionのJSON案の作成
 
 
 ## GlyCosmos Pathways
