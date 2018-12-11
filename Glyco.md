@@ -42,6 +42,11 @@ HEKの糖鎖合成経路の整理
 WURCSに変換してGlyTouCanからAccession numberを得ることに成功した。
 [Document](https://docs.google.com/spreadsheets/d/1Ktq4YPZfj94yhrgALKGFBjKo6bZJ1TaozxARm9v8bHg/edit?usp=sharing)
 
+* GlycanFormatConverterのAPI化
+* 変換時の環境を出力する処理の実装              
+テキスト変換後に, 入力されたテキスト, 入力されたテキストの形式, コンバーターのバージョンを出力する.
+ユーザーが変換処理を利用して何か問題が発生した場合に, コンバーターの環境がすぐに参照可能な状態にする.
+
 ## WURCSFrameworkの問題FIX
 ## members: Miura
 https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.
