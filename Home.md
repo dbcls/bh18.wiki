@@ -19,7 +19,7 @@ To be prepared:
 ## Projects
 
 - [Linking of Nanbyo (rare diseases) guidelines to existing disease vocabularies](Nanbyo-linking)
-- [Rare disease tool connect-a-thon](Rare-Disease-Tools)
+- [Rare disease tool connect-a-thon](Rare-Disease-Tool-Connectathon)
 - [Executable BioRuby documents](Executable-BioRuby-documents)
 - [[NBDC "Togo Site"]]
 - [[AgroLD]]
