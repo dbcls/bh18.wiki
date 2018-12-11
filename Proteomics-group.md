@@ -8,7 +8,8 @@ Members: Susumu Goto, Yuki Moriya, Shin Kawano, Akiyasu C. Yoshizawa, Tsuyoshi T
 **Human reference protein (peptide) database construction**
 
 * Swiss-Prot database with all variations (1). -> Replace with UniProt?
-  * Swiss-Prot-all (20,410 canonical proteins and 22,016 isoforms) is enough in case of human according to Yoshizawa-san's analysis.
+  * Swiss-Prot-all (20,410 canonical proteins and 22,016 isoforms) may not be enough.
+  * Consideration of variation will be necessary to cover possible variants.
 * Human lung cancer cell line data (KERO): Create protein sequence data from KERO vcf and Ensembl (2).
   * Currently by AnnoVar -> probably better be replaced by VEP (in correspondence with TogoVar).
 * Japanese and ExAC variation data (TogoVar): Create protein sequence data from TogoVar vcf and Ensembl by VEP (3).
