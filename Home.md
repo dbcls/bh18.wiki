@@ -18,6 +18,10 @@ To be prepared:
 
 ## Projects
 
+* [BH18 Excursion](http://tinyurl.com/bh18excursion)
+
+## Projects
+
 - [Linking of Nanbyo (rare disease) guidelines to existing disease vocabularies](Nanbyo-Linking)
 - [Rare disease tool connect-a-thon](Rare-Disease-Tool-Connectathon)
 - [Executable BioRuby documents](Executable-BioRuby-documents)
