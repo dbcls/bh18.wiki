@@ -1,5 +1,3 @@
-# Rare Disease Tool Connect-a-thon
-
 Purpose: Connecting platforms (PhenoTips, RD-Connect) and diagnosis tools (PubCaseFinder, Mendelian)
 
 1. RD-Connect→PubCaseFinder
