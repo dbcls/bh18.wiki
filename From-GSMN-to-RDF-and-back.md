@@ -85,3 +85,34 @@ WHERE
   }
 }
 ```
+To be run from the UniProt website:
+```sparql
+PREFIX up:<http://purl.uniprot.org/core/> 
+PREFIX taxon:<http://purl.uniprot.org/taxonomy/> 
+PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rh:<http://rdf.rhea-db.org/>
+SELECT 
+    ?protein 
+    ?rhea
+    ?reactionSide
+    ?chebi
+    ?coefficient
+    ?location
+WHERE{
+    ?protein up:organism        taxon:$ncbi_taxid ;
+             up:reviewed        true ;
+             up:annotation/up:catalyticActivity/up:catalyzedReaction ?rhea .
+    SERVICE <https://sparql.rhea-db.org/sparql> {
+       ?rhea         rh:status          ?rheaStatus ;
+                     rh:equation        ?rheaEquation ;
+                     rh:side            ?reactionSide .
+       ?reactionSide ?contains          ?participant .
+       ?contains     rdfs:subPropertyOf rh:contains ;
+                     rh:coefficient     ?coefficient .
+       ?participant  rh:compound        ?compound .
+       OPTIONAL{ ?participant rh:location        ?location . }
+       ?compound     rh:chebi           ?chebi .
+    }
+}
+```
