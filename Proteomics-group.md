@@ -10,7 +10,7 @@ Members: Susumu Goto, Yuki Moriya, Shin Kawano, Akiyasu C. Yoshizawa, Tsuyoshi T
 Reference protein (peptide) database construction.
 * SWISS-PROT database with all variations (1). -> Replace with UniProt?
 * Human lung cancer cell line data (KERO): Create protein sequence data from KERO vcf and Ensembl (2).
- * Currently by AnnoVar -> probably better be replaced by VEP (in correspondence with TogoVar).
+  * Currently by AnnoVar -> probably better be replaced by VEP (in correspondence with TogoVar).
 * Transcriptome data from TogoVar (3).
 * Merge 1 & 2 & 3.
 * Create peptide sequence data using several cleavage enzymes: Trypsin, Trypsin/P, Lys-C, ...
