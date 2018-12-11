@@ -1,6 +1,3 @@
-# Linking of Nanbyo (rare diseases) guidelines to existing disease vocabularies
-
-
 # Phenotype comparison/visualization literature
 * PhenoSimWeb: https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-018-4927-z
   ![](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12864-018-4927-z/MediaObjects/12864_2018_4927_Fig5_HTML.png)
