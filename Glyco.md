@@ -51,14 +51,19 @@ WURCSに変換してGlyTouCanからAccession numberを得ることに成功し�
 ## members: Miura
 https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.
 
+引き続きissue 17の問題にも取り組み中
+
 ## composition to WURCS/GlyTouCanID
 ### members: Miura, Kinoshita, Yamada, add members
 
-https://docs.google.com/document/d/1_pwr6FnU1gZ0ycP6KuhcMErXxK19YAquLEg4GZQd6lY/edit?usp=sharing
-pythonのプログラムを活用する形で良いという話が出ている.
+引数として書く残基の数を与えてWURCS文字列を返す関数を作成.（水）
+
+Docker化してAPI化に取り組む（木・金）
 
 ## WURCS validator
 ### members: Miura, Yamada
+
+↓問題整理
 
 https://gitlab.com/glycosmos/miura-problems/issues/14
 https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
