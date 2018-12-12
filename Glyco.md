@@ -52,7 +52,7 @@ WURCSに変換してGlyTouCanからAccession numberを得ることに成功し�
 
 ## WURCSFrameworkの問題FIX
 ## members: Miura
-https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.
+https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.-->マージサレマシタ
 
 引き続きissue 17の問題にも取り組み中
 
