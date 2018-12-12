@@ -81,4 +81,5 @@ Tuesday:
 Wednesday:
 * because of the dependency on jQuery, decided to just make GlycomeAtlas a GitLab Pages with CI
 * DONE!!  e.g. http://glycomeatlas.glycosmos.org/?GTC=G59522PY&species=Human&tissue=Lung
+* Now GlyCosmos just needs to be updated to link to glycomeatlas.glycosmos.org.
 
