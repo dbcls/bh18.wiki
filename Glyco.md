@@ -20,7 +20,10 @@ user <- Webサーバ(ｓｖｇ converter) <- Webサーバ(glycan format converte
 
 ## GlyCosmos Pathways
 ### members: Tamiko
-Pathwayページの更新(説明文追加)
+Pathwayページの更新
+* テスト環境[pathways/index](https://test.glycosmos.org/pathways/index)を更新
+* treeviewにdragとzoomの機能を追加
+* treeviewのパスウェイ名にカーソルを合わせるとReactomeのSummationと該当のReactomeのページへのリンクを表示
 
 ## Making MCAW RDF 
 ### members: Hosoda
