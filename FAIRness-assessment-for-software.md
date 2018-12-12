@@ -1,6 +1,7 @@
 Table of contents
 - [FAIRness assessment for software](#fairness-assessment-for-software)
 - [Background](#background)
+  - [FAIR Guide to software by Michel Dumontier](https://docs.google.com/document/d/1uiSq7gv7-WyRBJfHhpylWz-Uuu3KD1EKwXD_e-vPie0/edit?usp=sharing)
   - [4 simple recommendations for open source software (4OSS)](#4-simple-recommendations-for-open-source-software-4oss)
   - [10 Top FAIR things for software](#10-top-fair-things-for-software)
 - [BioHackathon](#biohackathon)
