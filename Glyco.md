@@ -66,6 +66,9 @@ Docker化してAPI化に取り組む（木・金）
 ## WURCS validator
 ### members: Miura, Yamada
 
+設計の方針は決めた.
+https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
+
 
 ## GlycomeAtlas Web Component development
 ### members: Kiyoko, with help from Tsuchiya, Nobu, Renji, Shiota
@@ -74,7 +77,3 @@ Docker化してAPI化に取り組む（木・金）
 * looked into BioJS but found that the current Javascript code is not very web component friendly
 * considering a hack to use in GlyCosmos
 
-↓問題整理
-
-https://gitlab.com/glycosmos/miura-problems/issues/14
-https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
