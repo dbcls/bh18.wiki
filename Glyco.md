@@ -73,7 +73,12 @@ https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/
 ## GlycomeAtlas Web Component development
 ### members: Kiyoko, with help from Tsuchiya, Nobu, Renji, Shiota
 
+Tuesday:
 * created GlycomeAtlas version that can take as input: species, tissue and (LinearCode or GlyTouCan ID)
 * looked into BioJS but found that the current Javascript code is not very web component friendly
 * considering a hack to use in GlyCosmos
+
+Wednesday:
+* because of the dependency on jQuery, decided to just make GlycomeAtlas a GitLab Pages with CI
+* DONE!!  e.g. http://glycomeatlas.glycosmos.org/?GTC=G59522PY&species=Human&tissue=Lung
 
