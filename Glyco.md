@@ -1,8 +1,30 @@
 # Glyco group
 
 ## CAZy RDFization
-### members: Kiyoko, Nicolas
-[CAZy schema](https://drive.google.com/open?id=14akLY5WOChyHl4JJdgn2geHaZz7qlq2j)
+### members: Kiyoko, Nicolas, (issaku)
+* [CAZy schema](https://drive.google.com/open?id=14akLY5WOChyHl4JJdgn2geHaZz7qlq2j)
+* update [CAZy schema 2018-12-13](https://raw.githubusercontent.com/glycoinfo/rdf/master/schema/cazy-schema.png)
+* Example of SPARQL Query
+```
+prefix dcterms: <http://purl.org/dc/terms/>
+prefix skos:  <http://www.w3.org/2004/02/skos/core#> 
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix up: <http://www.purl.uniprot.org/core/>
+prefix cazy: <http://www.cazy.org/owl/v1>
+SELECT  distinct ?cazy ?label ?comment ?organism ?mechanism
+FROM <http://rdf.glycoinfo.org/cazy>
+WHERE { 
+?cazy dcterms:identifier "CAA30801" .
+?cazy skos:altLabel ?label .
+?cazy rdfs:comment ?comment .
+?cazy rdfs:seeAlso ?db .
+?cazy up:organism ?o .
+?o up:name ?organism .
+?cazy up:annotation ?f .
+?family cazy:hasReportedFunction ?f .
+?family cazy:hasMechanism ?mechanism .
+}
+```
 
 ## Glycan visualization
 ### members: Renji, Tsuchiya
