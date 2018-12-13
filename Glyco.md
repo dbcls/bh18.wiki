@@ -74,6 +74,9 @@ Learning SPARQL
 WURCSに変換してGlyTouCanからAccession numberを得ることに成功した.
 [Document](https://docs.google.com/spreadsheets/d/1Ktq4YPZfj94yhrgALKGFBjKo6bZJ1TaozxARm9v8bHg/edit?usp=sharing)
 
+12/12
+GlycomeAtlasのAccession numberが登録されていないエントリーにナンバーを定義した.
+
 ### Aglyconeの例
 * Ma3(Ma3(Ma6)Ma6)Mb4GNb4GNb;N
 * Ab4GNb3Ab3ANa;S/T
@@ -87,6 +90,19 @@ WURCSに変換してGlyTouCanからAccession numberを得ることに成功し�
 * 変換時の環境を出力する処理の実装              
 テキスト変換後に, 入力されたテキスト, 入力されたテキストの形式, コンバーターのバージョンを出力する.
 ユーザーが変換処理を利用して何か問題が発生した場合に, コンバーターの環境がすぐに参照可能な状態にする.
+
+12/12
+GlycanFormatConverterをAPI化するためのフレームワークの雛形を作成した.
+何を参考にするかよくわからないため, Spring bootの勉強を行いながら実装をする.
+localhostで変換したい文字列を指定し, 任意のテキスト形式へ変換することに成功した.
+
+12/13
+LCのアグリコンのパースを行う.
+GlycanFormatConverterにおいてアグリコンを定義する.
+この値はJSONでも扱えるようにする.
+
+APIをConverter-apiと名付けてプッシュした.
+[Document](https://gitlab.com/glycosmos/glycanformatconverter)
 
 ## WURCSFrameworkの問題FIX
 ## members: Miura
