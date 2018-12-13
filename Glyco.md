@@ -160,4 +160,5 @@ Wednesday:
 
 ## Update Software
 ### members: Issaku
-* WURCSRDF/SPARQL WURCSFramework version 0.0.2 to 0.0.8
+* WURCSRDF/SPARQL
+> WURCSFramework version 0.0.2 to 0.0.8
