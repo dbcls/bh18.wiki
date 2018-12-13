@@ -82,7 +82,21 @@ Docker化してAPI化に取り組む（木・金）
 ## WURCS validator
 ### members: Miura, Yamada
 
-設計の方針は決めた.
+We decided to make a class for standardization and validation named WURCSGraphStandardization.
+The argument is WURCS string, and return value is standardized WURCS string or Error code and additional error information.
+This class call
+
+* WURCSImporter
+
+* ArrayToGraph
+
+* WURCSGraphNormalizer
+
+* GraphToArray
+
+* Error message corresponding to Error code are in new class of WURCSError 
+
+参考<br>
 https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
 
 
