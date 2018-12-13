@@ -50,9 +50,9 @@ WURCSに変換してGlyTouCanからAccession numberを得ることに成功し�
 * Ab4GNb3Ab3ANa;S/T
 * Ma2Ma6M[2PE]a4Ua#6Ino(acyl)P
 * Mb4GNb4GNa#PPDol
-; → アミノ酸1文字表記
-: → LinearCode形式の脂質表記
-# → その他グリコシドなど（パターンは無限にあると思います…）
+* ; → アミノ酸1文字表記
+* : → LinearCode形式の脂質表記
+* # → その他グリコシドなど（パターンは無限にあると思います…）
 
 * GlycanFormatConverterのAPI化
 * 変換時の環境を出力する処理の実装              
