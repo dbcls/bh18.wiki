@@ -45,6 +45,15 @@ HEKの糖鎖合成経路の整理
 WURCSに変換してGlyTouCanからAccession numberを得ることに成功した.
 [Document](https://docs.google.com/spreadsheets/d/1Ktq4YPZfj94yhrgALKGFBjKo6bZJ1TaozxARm9v8bHg/edit?usp=sharing)
 
+### Aglyconeの例
+* Ma3(Ma3(Ma6)Ma6)Mb4GNb4GNb;N
+* Ab4GNb3Ab3ANa;S/T
+* Ma2Ma6M[2PE]a4Ua#6Ino(acyl)P
+* Mb4GNb4GNa#PPDol
+; → アミノ酸1文字表記
+: → LinearCode形式の脂質表記
+# → その他グリコシドなど（パターンは無限にあると思います…）
+
 * GlycanFormatConverterのAPI化
 * 変換時の環境を出力する処理の実装              
 テキスト変換後に, 入力されたテキスト, 入力されたテキストの形式, コンバーターのバージョンを出力する.
