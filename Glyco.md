@@ -115,3 +115,6 @@ Wednesday:
 * DONE!!  e.g. http://glycomeatlas.glycosmos.org/?GTC=G59522PY&species=Human&tissue=Lung
 * Now GlyCosmos just needs to be updated to link to glycomeatlas.glycosmos.org.
 
+## Composition to WURCS API
+
+組成を表す数字(54120, 頭からHex, HexNAc, Fuc, NeuAc, NeuGcの数）で表される組成をWURCSに変換するプログラムを作成, API化.
