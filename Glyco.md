@@ -157,3 +157,6 @@ Wednesday:
 ## Composition to WURCS API
 
 組成を表す数字(54120, 頭からHex, HexNAc, Fuc, NeuAc, NeuGcの数）で表される組成をWURCSに変換するプログラムを作成, API化.
+
+## Update Software
+* WURCSRDF/SPARQL WURCSFramework version 0.0.2 to 0.0.8
