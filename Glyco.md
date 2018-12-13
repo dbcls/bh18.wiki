@@ -84,7 +84,9 @@ Docker化してAPI化に取り組む（木・金）
 
 We decided to make a class for standardization and validation named WURCSGraphStandardization.
 The argument is WURCS string, and return value is standardized WURCS string or Error code and additional error information.
-This class call
+
+下記のクラスを再利用しながら作成していく. throwsで止められているところの処理をなんとかしてエラーを返すようにする.
+エラーメッセージを整理してエラー番号をふる.
 
 * WURCSImporter
 
