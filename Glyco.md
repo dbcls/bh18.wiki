@@ -34,8 +34,15 @@ Learning SPARQL
 [Document](https://docs.google.com/document/d/10KNYrMqvsmJzbbXuLCA8pcCoO6Qg1h-vO5kIMrXDOQc/edit?usp=sharing)
 
 ## Pathway visualization
-### members: Akase
-HEKの糖鎖合成経路の整理
+[issues#62](https://gitlab.com/glycosmos/glycosmos-rails/issues/62)
+### members: Akase,Tamiko
+* HEKの糖鎖合成経路の整理 (Akase)
+* RDF作成 (Akase)
+    * Reactomeの「Biosynthesis of the N-glycan precursor (dolichol lipid-linked oligosaccharide, LLO) and transfer to a nascent protein」パスウェイについて、controllerのタンパク質に発現量の情報を繋げたRDFを作成した。
+* Ontology作成 (Tamiko)
+    * Reactomeのタンパク質から発現量をつなげるためのOntologyを作成した。
+    * [schema](https://www.draw.io/?state=%7B%22ids%22:%5B%2212-Hbltdbvo_GaAfaSfuGlpEr6F1ly41J%22%5D,%22action%22:%22open%22,%22userId%22:%22103094327870222973679%22%7D#G12-Hbltdbvo_GaAfaSfuGlpEr6F1ly41J)
+
 ## Conversion tool
 ### members: Tsuchiya
 * Example REST of GlycoCT to WURCS
