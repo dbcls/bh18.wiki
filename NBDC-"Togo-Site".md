@@ -10,7 +10,7 @@
 
 We will design for RDF data portal site for “wet” researchers.
 
-## What is “Togo Site” ? (Our dream)
+## What is “Togo Site” ? (Our purpose)
 
 * For “wet” researchers
 * Search all available RDF data sets
