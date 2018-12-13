@@ -23,7 +23,8 @@ Table of contents
     - [R1.1. (Meta)data are released with a clear and accessible data usage license](#r11-metadata-are-released-with-a-clear-and-accessible-data-usage-license)
     - [R1.2. (Meta)data are associated with detailed provenance](#r12-metadata-are-associated-with-detailed-provenance)
     - [R1.3. (Meta)data meet domain-relevant community standards](#r13-metadata-meet-domain-relevant-community-standards)
-- [Assessment against metrics via FAIR evaluator](#assessment-against-metrics-via-fair-evaluator)
+- [Assessment against metrics](#assessment-against-metrics)
+  - [Research software: BioKnowledge reviewer library](#research-software-bioknowledge-reviewer-library)
 
 # FAIRness assessment for software
 
@@ -213,7 +214,23 @@ Because of A2 "metadata should be accessible even when the data is no longer ava
 * See [F2. Data are described with rich metadata](#f2-data-are-described-with-rich-metadata)
 * Please be aware that some of the xommunity standards regarding software are not necessarily related to FAIR prinicples or metadata. There are many guides and recommendations for effective release of software. This can include everything from use of code versioning systems, code review, unit testing, performance testing, usability testing, issue trackers, discussion forums, user feedback mechanisms, dependency management, software documentation, release notes, containerization (e.g. Docker), and rollback plans. Either seek out a production readiness checklist or work with your community to establish what needs to be done to prepare a public release
 
-# Assessment against metrics via FAIR evaluator
+# Assessment against metrics
 
+## Research software: BioKnowledge reviewer library
 
-
+| Metric        | Metadata           | Data  |
+| --- | --- | --- |
+| FM-F1A: Identifier Uniqueness | DOI 10.5281/zenodo.2235452 | URL https://github.com/NuriaQueralt/graph-hypothesis-generation-lib/tree/v1.0 |
+| FM-F1B: Identifier persistence | https://www.doi.org/doi_handbook/6_Policies.html#6.5 | https://help.github.com/articles/github-terms-of-service/#o-disclaimer-of-warranties |
+| FM-F2: Machine-readability of metadata | https://zenodo.org/record/2235452 | NA |
+| FM-F3: Resource Identifier in Metadata | https://zenodo.org/record/2235452 | NA |
+| FM-F4: Indexed in a searchable resource | https://zenodo.org/search?page=1&size=20&q=zenodo.2235452 | https://github.com/search?q=graph-hypothesis-generation-lib |
+| FM-A1.1: Access Protocol | HTTPS, open true, free true | HTTPS, open true, free true |
+| FM-A1.2: Access authorization | false | false |
+| FM-A2: Metadata Longevity | http://about.zenodo.org/policies/ | NA |
+| FM-I1: Use a Knowledge Representation Language | http://schema.org/docs/jsonldcontext.json | NA |
+| FM-I2: Use FAIR Vocabularies | http://schema.org/docs/jsonldcontext.json | NA |
+| FM-I3: Use Qualified References | NA | input: Edges to build the structured review, http://edamontology.org/data_2080; output, Structured review network, http://edamontology.org/data_2600 |
+| FM-R1.1: Accessible Usage License | https://zenodo.org/record/2235452 | https://github.com/NuriaQueralt/graph-hypothesis-generation-lib/blob/master/LICENSE |
+| FM-R1.2: Detailed Provenance | http://schema.org | NA|
+| FM-R1.3: Meets Community Standards | ? | ? |
