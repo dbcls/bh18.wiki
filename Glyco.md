@@ -137,8 +137,9 @@ The argument is WURCS string, and return value is standardized WURCS string or E
 * Error message corresponding to Error code are in new class of WURCSError 
 
 参考<br>
-https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
+* https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
 
+* [WURCSConversionValidatorForGlycoCT in GFC](https://bitbucket.org/glycosw/glycanformatconverter/src/WURCSToGlycoCT/GlycanFormatConverter/src/main/java/org/glycoinfo/GlycanFormatconverter/io/GlycoCT/WURCSConversionValidatorForGlycoCT.java)
 
 ## GlycomeAtlas Web Component development
 ### members: Kiyoko, with help from Tsuchiya, Nobu, Renji, Shiota
