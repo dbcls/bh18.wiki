@@ -29,6 +29,7 @@ To be prepared:
 - [[AgroLD]]
 - [[Plant Breeding Ontology (PBO)]]
 - [[Single Cell Ontology (scOnto)]]
+- [[Library for structured reviews generation. NGLY1 Deficiency regulatory use case.]]
 
 ## Schedule at a glance
 
