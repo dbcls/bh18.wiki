@@ -28,6 +28,7 @@ To be prepared:
 - [[NBDC "Togo Site"]]
 - [[AgroLD]]
 - [[Plant Breeding Ontology (PBO)]]
+- [[Single Cell Ontology (scOnto)]]
 
 ## Schedule at a glance
 
