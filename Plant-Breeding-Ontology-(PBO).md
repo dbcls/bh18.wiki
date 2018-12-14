@@ -29,8 +29,8 @@ Several use cases and competency questions were collected. You can find below so
 
 * Which breeding methods are related to 'male sterility'?
 * Which are the (breeding) methods of trait introduction?
-* How else is the 'biolistic' method know?
-
+* How else is the 'biolistic' method known?
+* How is the term 'inbred line' known in spanish, french, dutch and german?
 
 **Next steps**
 
