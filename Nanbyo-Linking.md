@@ -19,3 +19,6 @@
 
 * between-databases comparison: detecting inconsistent association of gene/diseases to HPO terms 
 * within-database comparison: detecting structure in HPO term usage    
+
+## Links for nanbyo diseases
+  * https://docs.google.com/spreadsheets/d/1S0BBLsJ3vjqoZHD5oUni8JQOuWGQ_H5rCHTskiigS-I/edit?usp=sharing
