@@ -25,6 +25,7 @@ Table of contents
     - [R1.3. (Meta)data meet domain-relevant community standards](#r13-metadata-meet-domain-relevant-community-standards)
 - [Assessment against metrics](#assessment-against-metrics)
   - [Research software: BioKnowledge reviewer library](#research-software-bioknowledge-reviewer-library)
+- [Conclusions](#conclusions)
 
 # FAIRness assessment for software
 
@@ -218,19 +219,27 @@ Because of A2 "metadata should be accessible even when the data is no longer ava
 
 ## Research software: BioKnowledge reviewer library
 
-| Metric        | Metadata           | Data  |
-| --- | --- | --- |
-| FM-F1A: Identifier Uniqueness | DOI 10.5281/zenodo.2235452 | URL https://github.com/NuriaQueralt/graph-hypothesis-generation-lib/tree/v1.0 |
-| FM-F1B: Identifier persistence | https://www.doi.org/doi_handbook/6_Policies.html#6.5 | https://help.github.com/articles/github-terms-of-service/#o-disclaimer-of-warranties |
-| FM-F2: Machine-readability of metadata | https://zenodo.org/record/2235452 | NA |
-| FM-F3: Resource Identifier in Metadata | https://zenodo.org/record/2235452 | NA |
-| FM-F4: Indexed in a searchable resource | https://zenodo.org/search?page=1&size=20&q=zenodo.2235452 | https://github.com/search?q=graph-hypothesis-generation-lib |
-| FM-A1.1: Access Protocol | HTTPS, open true, free true | HTTPS, open true, free true |
-| FM-A1.2: Access authorization | false | false |
-| FM-A2: Metadata Longevity | http://about.zenodo.org/policies/ | NA |
-| FM-I1: Use a Knowledge Representation Language | http://schema.org/docs/jsonldcontext.json | NA |
-| FM-I2: Use FAIR Vocabularies | http://schema.org/docs/jsonldcontext.json | NA |
-| FM-I3: Use Qualified References | NA | input: Edges to build the structured review, http://edamontology.org/data_2080; output, Structured review network, http://edamontology.org/data_2600 |
-| FM-R1.1: Accessible Usage License | https://zenodo.org/record/2235452 | https://github.com/NuriaQueralt/graph-hypothesis-generation-lib/blob/master/LICENSE |
-| FM-R1.2: Detailed Provenance | http://schema.org | NA|
-| FM-R1.3: Meets Community Standards | ? | ? |
+| Metric        | Metadata           | Data  | Evaluator
+| --- | --- | --- | --- |
+| FM-F1A: Identifier Uniqueness | DOI 10.5281/zenodo.2235452 | URL https://github.com/NuriaQueralt/graph-hypothesis-generation-lib/tree/v1.0 | Passing |
+| FM-F1B: Identifier persistence | https://www.doi.org/doi_handbook/6_Policies.html#6.5 | https://help.github.com/articles/github-terms-of-service/#o-disclaimer-of-warranties |pending |
+| FM-F2: Machine-readability of metadata | https://zenodo.org/record/2235452 | NA | pending | 
+| FM-F3: Resource Identifier in Metadata | https://zenodo.org/record/2235452 | NA | passing | 
+| FM-F4: Indexed in a searchable resource | https://zenodo.org/search?page=1&size=20&q=zenodo.2235452 | https://github.com/search?q=graph-hypothesis-generation-lib | pending |
+| FM-A1.1: Access Protocol | HTTPS, open true, free true | HTTPS, open true, free true | pending |
+| FM-A1.2: Access authorization | false | false | pending |
+| FM-A2: Metadata Longevity | http://about.zenodo.org/policies/ | NA | pending |
+| FM-I1: Use a Knowledge Representation Language | http://schema.org/docs/jsonldcontext.json | NA | pending |
+| FM-I2: Use FAIR Vocabularies | http://schema.org/docs/jsonldcontext.json | NA | pending |
+| FM-I3: Use Qualified References | NA | input: Edges to build the structured review, http://edamontology.org/data_2080; output, Structured review network, http://edamontology.org/data_2600 | community |
+| FM-R1.1: Accessible Usage License | https://zenodo.org/record/2235452 | https://github.com/NuriaQueralt/graph-hypothesis-generation-lib/blob/master/LICENSE | pending |
+| FM-R1.2: Detailed Provenance | http://schema.org | NA| pending/community |
+| FM-R1.3: Meets Community Standards | ? | ? | community |
+
+# Conclusions
+
+The FAIR evaluator, also a project at BH18-Matsue, is a good starting point for FAIRness assessment. However, given the community factor inhent to FAIR principles, there is the need to 
+* create community standards, 
+* create community standars registries, 
+* define community validators, and
+* make FAIR evaluator and community validators work together
