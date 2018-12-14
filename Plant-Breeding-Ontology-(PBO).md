@@ -14,3 +14,7 @@ PBO was available as a flat excel file. Later on, PBO became available in OBO fo
 
 **How can I contribute to PBO?**
 
+Feedback is very welcome at any level (e.g. terminology, definitions, categorisation, ...). Please contact directly Erick Antezana.
+
+**PBO at the BioHackathon 2018**
+
