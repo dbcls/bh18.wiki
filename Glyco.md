@@ -115,7 +115,7 @@ https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. �
 
 引数として書く残基の数を与えてWURCS文字列を返す関数を作成.（水）
 
-Docker化してAPI化に取り組む（木・金）
+Docker化してAPI化(木）
 
 ## WURCS validator
 ### members: Miura, Yamada
