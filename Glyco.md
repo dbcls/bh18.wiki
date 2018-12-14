@@ -163,3 +163,10 @@ https://gitlab.com/glycosmos/glycan-composition-to-wurcs-string/blob/master/READ
 ### members: Issaku
 * WURCSRDF/SPARQL
 > WURCSFramework version 0.0.2 to 0.0.8
+
+## GlyTouCan Web Components
+### members: Aoki
+[Demo Site](http://gtc-wc-demo.glycosmos.org/)
+[Demo Site for Image Component](http://gtc-wc-image.glycosmos.org/)
+[Demo Site for Menu Component](http://gtc-wc-menu-image.glycosmos.org/)
+
