@@ -159,6 +159,10 @@ Wednesday:
 組成を表す数字(221201, 頭からHex, HexNAc, Fuc, NeuAc, NeuGc, core((Man)3(GlcNAc)2)の有無の数）で表される組成をWURCSに変換するプログラムを作成, API化. 
 https://gitlab.com/glycosmos/glycan-composition-to-wurcs-string/blob/master/README.md
 
+## Composition to GlyTouCan ID UI
+https://glycosmos.gitlab.io/compo2wurcsui
+
+
 ## Update Software
 ### members: Issaku
 * WURCSRDF/SPARQL
