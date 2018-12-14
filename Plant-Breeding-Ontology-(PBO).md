@@ -21,10 +21,16 @@ Feedback is very welcome at any level (e.g. terminology, definitions, categorisa
 PBO underwent a major refinement during the BioHackathon. PBO has in particular grown by including many new related terms, which were added automatically. Thus, manual curation is still needed. The domains that got automatically enriched are:
 
 * genes / function
-* events
+* genetic events
 * organisms
 * breeding methods
 
+Several use cases and competency questions were collected. You can find below some competency questions:
+
+* Which breeding methods mak?
+* Which are the (breeding) methods of trait introduction?
+* How else is the 'biolistic' method know?
+
 **Next steps**
 
-PBO is 
+During the BioHackathon 2018, PBO has reached a next level of improvement. Nevertheless, it still needs further refinement. The semantic data representation will continue evolving. More data (entries) are expected to get integrated (e.g. phenotyping).
