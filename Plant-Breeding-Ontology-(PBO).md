@@ -18,4 +18,10 @@ Feedback is very welcome at any level (e.g. terminology, definitions, categorisa
 
 **PBO at the BioHackathon 2018**
 
-PBO underwent a major refinement during the BioHackathon. PBO has in particular grown by including many new related terms, which were added automatically. Thus, manual curation is still needed. 
+PBO underwent a major refinement during the BioHackathon. PBO has in particular grown by including many new related terms, which were added automatically. Thus, manual curation is still needed. The domains that got automatically enriched are:
+
+* genes / function
+* events
+* organisms
+* breeding methods
+
