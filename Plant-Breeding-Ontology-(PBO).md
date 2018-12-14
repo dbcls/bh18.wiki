@@ -27,9 +27,10 @@ PBO underwent a major refinement during the BioHackathon. PBO has in particular 
 
 Several use cases and competency questions were collected. You can find below some competency questions:
 
-* Which breeding methods mak?
+* Which breeding methods are related to 'male sterility'?
 * Which are the (breeding) methods of trait introduction?
 * How else is the 'biolistic' method know?
+
 
 **Next steps**
 
