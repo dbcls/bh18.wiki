@@ -1,15 +1,16 @@
 Purpose: Connecting platforms (PhenoTips, RD-Connect) and diagnosis tools (PubCaseFinder, Mendelian)
 
-1. RD-Connect→PubCaseFinder
+1. RD-Connect
 
-    * add a link from the RD-Connect case summary to open PubCaseFinder with the case's phenotype terms and genes
+    * added a link from the RD-Connect case summary to open PubCaseFinder with the case's phenotype terms and genes
 
-1. PhenoTips→PubCaseFinder/Mendelian
+1. PhenoTips
 
-    * refactor the PhenoTips diagnosis suggestion service
-    * add admin configuration to select source of diagnosis suggestions
-    * improve UI of diagnosis suggestions
+    * added support for PubCaseFinder as a diagnosis suggestion service
+    * added support for ORDO diagnosis suggestions
+    * improved UI of diagnosis suggestions
 
-1. PubCaseFinder→PhenoTips
+1. PubCaseFinder
 
-    * add button to create a new patient in PhenoTips from the HPO terms that have entered
+    * added button to create a new patient in PhenoTips from the HPO terms that have entered
+    * added support for HGNC identifiers
