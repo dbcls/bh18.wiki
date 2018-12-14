@@ -38,6 +38,8 @@ user <- Webサーバ(ｓｖｇ converter) <- Webサーバ(glycan format converte
 <br>
 * 12/11: JSONをパースする処理の実装と、それに伴うJSONの構成の改善
   * Glycan compositionのJSON案の作成
+* Renji: 最終的には、DrwRINGS2上で普通の糖鎖構造、フラグメント構造のSVGを出力できるようにした。Repeat構造、Cyclic構造、Bridge構造はまだ。
+nodeJSでWebサーバの立ち上げることはできた。JavaScriptのES6をnodejs上から呼び出せるようにbabelを使用したトランスパイルを試している途中
 
 
 ## GlyCosmos Pathways
