@@ -156,7 +156,8 @@ Wednesday:
 
 ## Composition to WURCS API
 
-組成を表す数字(54120, 頭からHex, HexNAc, Fuc, NeuAc, NeuGcの数）で表される組成をWURCSに変換するプログラムを作成, API化.
+組成を表す数字(221201, 頭からHex, HexNAc, Fuc, NeuAc, NeuGc, core((Man)3(GlcNAc)2)の有無の数）で表される組成をWURCSに変換するプログラムを作成, API化. 
+https://gitlab.com/glycosmos/glycan-composition-to-wurcs-string/blob/master/README.md
 
 ## Update Software
 ### members: Issaku
