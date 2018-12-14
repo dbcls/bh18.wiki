@@ -176,7 +176,7 @@ Wednesday:
 https://gitlab.com/glycosmos/glycan-composition-to-wurcs-string/blob/master/README.md
 
 ## Composition to GlyTouCan ID UI
-https://glycosmos.gitlab.io/compo2wurcsui
+https://comp2wurcsui.glycosmos.org/
 
 
 ## Update Software
