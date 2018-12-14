@@ -2,14 +2,9 @@ https://docs.google.com/presentation/d/1mKKzD8erZc5Qbrbr1CDck76PGy8ZJecshmsqkRPM
 
 * We created a CI workflow for BioRuby documentation.
 * This workflow is automated and the Ruby code result is reproducible.
-* 
 
-First we update the documents in github
-This update is sent to TravisCI
-Travis runs rubydown for the documents
-
-
-
+* Once the github repo is updated, Travis CI pull the document and runs rubydown and generate HTML.
+* Next Travis CI upload the HTML to surge.sh. Surge.sh is static web publishing service.
 
 
 - https://github.com/sciruby-jp/rubydown
