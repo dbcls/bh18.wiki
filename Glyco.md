@@ -51,7 +51,9 @@ Pathwayページの更新
 
 ## Making MCAW RDF 
 ### members: Hosoda
-Learning SPARQL
+* RDFとSPARQLの勉強をした
+* MCAWのRDF構成を決めて、図を作成し、主語と目的語のURIを作成中<br>RDF構成図はhttps://drive.google.com/file/d/1ms5rJIjHGqb01ec91K60OJTei7IFCBf0/view?usp=sharing
+
 
 ## GlyTouCan new registration flow
 ### members: Nobuyuki, Daisuke, Masaaki
