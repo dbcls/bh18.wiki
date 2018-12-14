@@ -27,6 +27,7 @@ To be prepared:
 - [Executable BioRuby documents](Executable-BioRuby-documents)
 - [[NBDC "Togo Site"]]
 - [[AgroLD]]
+- [[Plant Breeding Ontology (PBO)]]
 
 ## Schedule at a glance
 
