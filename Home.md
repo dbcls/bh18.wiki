@@ -9,12 +9,12 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 * [BH18 Topics](http://tinyurl.com/bh18topics)
 * [BH18 Ruby](http://tinyurl.com/bh18ruby)
 * [BH18 Tuesday wrap up](http://tinyurl.com/bh18tue)
+* [BH18 Final wrap up](http://tinyurl.com/bh18final)
+* [BH18 Comments](http://tinyurl.com/bh18comments)
 
 To be prepared:
 
-* [BH18 Final wrap up](http://tinyurl.com/bh18final)
 * [BH18 Paper](https://tinyurl.com/bh18writethon)
-* [BH18 Comments](http://tinyurl.com/bh18comments)
 
 ## Projects
 
