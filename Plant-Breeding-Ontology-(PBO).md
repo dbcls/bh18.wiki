@@ -4,11 +4,13 @@ The PBO aims standardizing the terminology used by plant breeding-related profes
 
 PBO was originally maintained as a glossary (called PLABREGLO = Plant Breeding Glossary). PLABREGLO served a basis to continue building PBO.
 
-**PBO is crop/species/variety agnostic **
+**PBO is crop/species/variety agnostic**
 
 PBO is semantically designed to accommodate the terminology supporting breeding activities across different organisms. Nevertheless, certain entries are organism specific.
 
 **PBO availability**
 
-PBO was available as a flat excel file. Later on, PBO became available in OBO format, so that the connectivity with other bio-ontologies (such as the Crop Ontology) could be performed much more smoothly. 
+PBO was available as a flat excel file. Later on, PBO became available in OBO format, so that the connectivity with other bio-ontologies (such as the Crop Ontology) could be performed much more smoothly. Nowadays, PBO is mainly available in OBO format and in RDF format (the later still under major remodelling). You can get a copy of PBO at this address: [[add link]]
+
+**How can I contribute to PBO?**
 
