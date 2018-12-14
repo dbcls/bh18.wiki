@@ -61,9 +61,25 @@ Learning SPARQL
 * HEKの糖鎖合成経路の整理 (Akase)
 * RDF作成 (Akase)
     * Reactomeの「Biosynthesis of the N-glycan precursor (dolichol lipid-linked oligosaccharide, LLO) and transfer to a nascent protein」パスウェイについて、controllerのタンパク質に発現量の情報を繋げたRDFを作成した。
+    * endpoint : https://test.ts.glycosmos.org/sparql
+    * Sample SPARQL Query
+```
+prefix MGED:<http://mged.sourceforge.net/ontologies/MGEDOntology.owl#>
+prefix sio:<http://semanticscience.org/resource/>
+SELECT DISTINCT *
+WHERE {
+?protein  MGED:has_result ?result .
+?result sio:SIO_000216 ?MeasurementValue .
+?MeasurementValue sio:SIO_000300 ?m_value .
+}
+```
 * Ontology作成 (Tamiko)
     * Reactomeのタンパク質から発現量をつなげるためのOntologyを作成した。
     * [schema](https://www.draw.io/?state=%7B%22ids%22:%5B%2212-Hbltdbvo_GaAfaSfuGlpEr6F1ly41J%22%5D,%22action%22:%22open%22,%22userId%22:%22103094327870222973679%22%7D#G12-Hbltdbvo_GaAfaSfuGlpEr6F1ly41J)
+
+* Sparqlist作成 （Tamiko）
+    * SPVで糖鎖合成経路を描画するためのパラメータを取得するSparqlistを作成。
+    * [pathway_viewer_SPV_glycan](https://test.sparqlist.glycosmos.org/sparqlist/pathway_viewer_SPV_glycan2)
 
 ## Conversion tool
 ### members: Tsuchiya
