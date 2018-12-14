@@ -166,7 +166,7 @@ https://gitlab.com/glycosmos/glycan-composition-to-wurcs-string/blob/master/READ
 
 ## GlyTouCan Web Components
 ### members: Aoki
-[Demo Site](http://gtc-wc-demo.glycosmos.org/)
-[Demo Site for Image Component](http://gtc-wc-image.glycosmos.org/)
-[Demo Site for Menu Component](http://gtc-wc-menu-image.glycosmos.org/)
+* [Demo Site](http://gtc-wc-demo.glycosmos.org/)
+* [Demo Site for Image Component](http://gtc-wc-image.glycosmos.org/)
+* [Demo Site for Menu Component](http://gtc-wc-menu-image.glycosmos.org/)
 
