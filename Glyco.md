@@ -135,13 +135,6 @@ MAP strings with two of multiple connecting point with backbone of monosaccharid
  
 https://gitlab.com/glycosmos/miura-problems/issues/7 
 
-## composition to WURCS/GlyTouCanID
-### members: Miura, Kinoshita, Yamada, add members
-
-引数として書く残基の数を与えてWURCS文字列を返す関数を作成.（水）
-
-Docker化してAPI化(木）
-
 ## Developed WURCS validator
 ### members: Miura, Yamada
 
@@ -184,8 +177,9 @@ Wednesday:
 
 ## Composition to WURCS API
 
-組成を表す数字(221201, 頭からHex, HexNAc, Fuc, NeuAc, NeuGc, core((Man)3(GlcNAc)2)の有無の数）で表される組成をWURCSに変換するプログラムを作成, API化. 
 https://gitlab.com/glycosmos/glycan-composition-to-wurcs-string/blob/master/README.md
+
+https://ncompo2wurcs.glycosmos.org/Ncomp2wurcs?hex=2&hexnac=2&fuc=1&neuac=2&neugc=0&core=1
 
 ## Composition to GlyTouCan ID UI
 https://comp2wurcsui.glycosmos.org/
