@@ -142,7 +142,7 @@ https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. �
 
 Docker化してAPI化(木）
 
-## WURCS validator
+## Developed WURCS validator
 ### members: Miura, Yamada
 
 We decided to make a class for standardization and validation named WURCSGraphStandardization.
