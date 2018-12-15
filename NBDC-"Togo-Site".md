@@ -1,4 +1,4 @@
-# Member
+# Members
 
 * Shigeru Yatsuzuka
 * Yoshitaka Sugisawa
@@ -8,7 +8,7 @@
 
 We will design for RDF data portal site for “wet” researchers.
 
-# What is “Togo Site” ? (Our purpose)
+# What is “Togo Site” ? (Our final purpose)
 
 * For “wet” researchers
 * Search all available RDF data sets
@@ -16,5 +16,5 @@ We will design for RDF data portal site for “wet” researchers.
 
 # Release steps
 
-1. Query: Gene ID -> Result: Wikidata + References of results in NBDC/DBCLS databases
-1. Query: Any keyword -> Result: Wikidata + References of results in NBDC/DBCLS databases + alpha
+1. Query: Gene ID -> Result: Wikidata + References of results in NBDC/DBCLS 7 services
+1. Query: Any keyword -> Result: Wikidata + References of results in NBDC/DBCLS services + other major services
