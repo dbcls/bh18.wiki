@@ -131,9 +131,9 @@ Converter-apiの実行環境などを調整してもらい, GitLabでビルド�
 
 ## WURCSFrameworkの問題FIX
 ## members: Miura
-https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.-->マージサレマシタ
-
-引き続きissue 17の問題にも取り組み中
+MAP strings with two of multiple connecting point with backbone of monosaccharide residue has some problem the position was not determined. This causes the many writing methods of WURCS for the same structure of glycan. this problems are solved in this Hackathon. For the open chain symmetric residue such as glycerol often the reverse the order of backbone carbon. When the reverse procedure, wrong reverse the arrow from a backbone to a leaf modification. thus the procedure is corrected. The made corrections was reflected to the master branch of the WURCSFramework 0.0.8 version in this Hackathon.
+ 
+https://gitlab.com/glycosmos/miura-problems/issues/7 
 
 ## composition to WURCS/GlyTouCanID
 ### members: Miura, Kinoshita, Yamada, add members
