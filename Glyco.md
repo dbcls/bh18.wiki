@@ -125,8 +125,8 @@ APIをConverter-apiと名付けてプッシュした.
 [Document](https://gitlab.com/glycosmos/glycanformatconverter)
 
 12/14
-* Converter-apiの実行環境などを調整してもらいビルドを行った.
-テスト環境でのデプロイに成功したため, 変換ツールのAPI化に(恐らく)成功した.
+* Converter-apiの実行環境などを調整してもらいビルドを行った.br
+テスト環境でのデプロイに成功したため, 変換ツールのAPI化に(恐らく)成功した.br
 時間の都合上GitLabのドメインにアクセスして実行可能か試していないが, localhostでのテストに成功したため問題はなさそう.
 
 ## WURCSFrameworkの問題FIX
