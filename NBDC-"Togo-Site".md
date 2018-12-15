@@ -18,7 +18,3 @@ We will design for RDF data portal site for “wet” researchers.
 
 1. Query: Gene ID -> Result: Wikidata + References of results in NBDC/DBCLS 7 services
 1. Query: Any keyword -> Result: Wikidata + References of results in NBDC/DBCLS services + other major services
-
-# Mockups
-
-## Input page
