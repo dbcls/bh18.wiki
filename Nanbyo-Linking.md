@@ -22,3 +22,4 @@
 
 ## Links for nanbyo diseases
   * https://docs.google.com/spreadsheets/d/1S0BBLsJ3vjqoZHD5oUni8JQOuWGQ_H5rCHTskiigS-I/edit?usp=sharing
+  * https://docs.google.com/spreadsheets/d/10tmsxM-43XV1SzIpxxGGQ6pcF4MOTjwyWpEH_D-Erko/edit?usp=sharing
