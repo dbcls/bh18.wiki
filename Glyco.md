@@ -152,7 +152,7 @@ The WURCS validator named WURCSGraphStandardization.java which use the classes b
 
 * WURCSGraphToArray: Normalized WURCS “graph” are traversed and determined the priority of branches or residues order etc. finally, WURCSGraphToArray make WURCS “array” and the standadized WURCS string. 
 
-In addition, Errow messages are collected in a Error message corresponding to Error code are in new class of WURCSError 
+In addition, Error messages are collected in a Error message corresponding to Error code are in new class of WURCSError 
 
 Another impotant validation of WURCS strings is to compare the inputted WURCS string and Standarized WURCS string.  Then we also developed the two Graph made by these WURCS strings are compared and judged whether these are same.
 
