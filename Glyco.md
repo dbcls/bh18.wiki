@@ -124,6 +124,11 @@ GlycanFormatConverterにおいてアグリコンを定義する.br
 APIをConverter-apiと名付けてプッシュした.
 [Document](https://gitlab.com/glycosmos/glycanformatconverter)
 
+12/14
+* Converter-apiの実行環境などを調整してもらいビルドを行った.
+テスト環境でのデプロイに成功したため, 変換ツールのAPI化に(恐らく)成功した.
+時間の都合上GitLabのドメインにアクセスして実行可能か試していないが, localhostでのテストに成功したため問題はなさそう.
+
 ## WURCSFrameworkの問題FIX
 ## members: Miura
 https://gitlab.com/glycosmos/miura-problems/issues/7 にある課題を解決. 全WURCSへのテストを行って修正版をpush, マージのためのプルリクエストを作成した.-->マージサレマシタ
