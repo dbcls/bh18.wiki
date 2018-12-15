@@ -45,4 +45,4 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 
 ### Sat, Dec 16 - Writethon
 
-- 09:00-12:00 Write up a [draft paper](http://tinyurl.com/bh18draft)
+- 09:00-12:00 Write up a [draft paper](http://tinyurl.com/bh18writethon)
