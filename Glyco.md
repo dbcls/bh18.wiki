@@ -145,21 +145,24 @@ Docker化してAPI化(木）
 ## Developed WURCS validator
 ### members: Miura, Yamada
 
-We decided to make a class for standardization and validation named WURCSGraphStandardization.
-The argument is WURCS string, and return value is standardized WURCS string or Error code and additional error information.
+We degined WURCS validator to remove wrong WURCSs when those are reposited or already in GlyTouCan.  WURCSFramework were utilized in the validator. Validations ware made in procedure of Standardization of WURCS straing. if no error in the validation the validation method is return Standardized WURCS straing, othrewise return Error number and some information related to the wrong part or WURCS.
 
-下記のクラスを再利用しながら作成していく. throwsで止められているところの処理をなんとかしてエラーを返すようにする.
-エラーメッセージを整理してエラー番号をふる.
+The WURCS validator named WURCSGraphStandardization.java which use the classes below:
 
-* WURCSImporter
+* WURCSImporter: import and parse WURCS strings.
 
-* ArrayToGraph
+* ArrayToGraph: convert the parsed WURCS data to structured test format called WURCS “array”
 
-* WURCSGraphNormalizer
+* WURCSGraphToArray: convert the WURCS “array” to the data with graph structure called WURCS “graph”.
 
-* GraphToArray
+* WURCSGraphNormalizer: Normalize the graph. Normalizer examine the root residue of the tree structure of glycan, or expanding the repeat structure etc.
 
-* Error message corresponding to Error code are in new class of WURCSError 
+* WURCSGraphToArray: Normalized WURCS “graph” are traversed and determined the priority of branches or residues order etc. finally, WURCSGraphToArray make WURCS “array” and the standadized WURCS string. 
+
+In addition, Errow messages are collected in a Error message corresponding to Error code are in new class of WURCSError 
+
+Another impotant validation of WURCS strings is to compare the inputted WURCS string and Standarized WURCS string.  Then we also developed the two Graph made by these WURCS strings are compared and judged whether these are same.
+
 
 参考<br>
 * https://docs.google.com/document/d/1rf_DacNpvZiS3F2WP-IJojS7CARDLW6DWS6uZbT3Zok/edit?usp=sharing
