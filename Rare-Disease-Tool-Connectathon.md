@@ -2,7 +2,7 @@ Purpose: Connecting platforms (PhenoTips, RD-Connect) and diagnosis tools (PubCa
 
 1. RD-Connect
 
-    * added link from RD-Connect variant prioritisation results to open PubCaseFinder showing PubCaseFinder's diagnosis suggestions based upon the passed phenotype terms and gene from the case
+    * added link from RD-Connect variant prioritisation results to PubCaseFinder's diagnosis suggestions based upon the passed phenotype terms and gene from the case
 
 1. PhenoTips
 
