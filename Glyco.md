@@ -108,25 +108,25 @@ GlycomeAtlasのAccession numberが登録されていないエントリーにナ�
 
 * GlycanFormatConverterのAPI化
 * 変換時の環境を出力する処理の実装              
-テキスト変換後に, 入力されたテキスト, 入力されたテキストの形式, コンバーターのバージョンを出力する.br
-ユーザーが変換処理を利用して何か問題が発生した場合に, コンバーターの環境がすぐに参照可能な状態にする.br
+テキスト変換後に, 入力されたテキスト, 入力されたテキストの形式, コンバーターのバージョンを出力する.<br>
+ユーザーが変換処理を利用して何か問題が発生した場合に, コンバーターの環境がすぐに参照可能な状態にする.<br>
 
 12/12
-GlycanFormatConverterをAPI化するためのフレームワークの雛形を作成した.br
-何を参考にするかよくわからないため, Spring bootの勉強を行いながら実装をする.br
-localhostで変換したい文字列を指定し, 任意のテキスト形式へ変換することに成功した.br
+GlycanFormatConverterをAPI化するためのフレームワークの雛形を作成した.<br>
+何を参考にするかよくわからないため, Spring bootの勉強を行いながら実装をする.<br>
+localhostで変換したい文字列を指定し, 任意のテキスト形式へ変換することに成功した.<br>
 
 12/13
-LCのアグリコンのパースを行う.br
-GlycanFormatConverterにおいてアグリコンを定義する.br
-この値はJSONでも扱えるようにする.br
+LCのアグリコンのパースを行う.<br>
+GlycanFormatConverterにおいてアグリコンを定義する.<br>
+この値はJSONでも扱えるようにする.<br>
 
 APIをConverter-apiと名付けてプッシュした.
 [Document](https://gitlab.com/glycosmos/glycanformatconverter)
 
 12/14
-Converter-apiの実行環境などを調整してもらいビルドを行った.br
-テスト環境でのデプロイに成功したため, 変換ツールのAPI化に(恐らく)成功した.br
+Converter-apiの実行環境などを調整してもらい, GitLabでビルドを行った.<br>
+テスト環境でのデプロイに成功したため, 変換ツールのAPI化に(恐らく)成功した.<br>
 時間の都合上GitLabのドメインにアクセスして実行可能か試していないが, localhostでのテストに成功したため問題はなさそう.
 
 ## WURCSFrameworkの問題FIX
