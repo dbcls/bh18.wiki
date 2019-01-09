@@ -138,7 +138,7 @@ https://gitlab.com/glycosmos/miura-problems/issues/7
 ## Developed WURCS validator
 ### members: Miura, Yamada
 
-We degined WURCS validator to remove wrong WURCSs when those are reposited or already in GlyTouCan.  WURCSFramework were utilized in the validator. Validations ware made in procedure of Standardization of WURCS straing. if no error in the validation the validation method is return Standardized WURCS straing, othrewise return Error number and some information related to the wrong part or WURCS.
+We designed WURCS validator to remove wrong WURCSs when those are reposited or already in GlyTouCan. WURCSFramework were utilized in the validator. Validations ware made in procedure of Standardization of WURCS string. if no error in the validation the validation method is return Standardized WURCS string, otherwise return Error number and some information related to the wrong part or WURCS.
 
 The WURCS validator named WURCSGraphStandardization.java which use the classes below:
 
