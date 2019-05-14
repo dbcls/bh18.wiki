@@ -12,7 +12,7 @@ Use the [mailing list](http://groups.google.com/group/biohackathon) to contact t
 * [BH18 Final wrap up](http://tinyurl.com/bh18final)
 * [BH18 Comments](http://tinyurl.com/bh18comments)
 
-## Projects
+## Events
 
 * [BH18 Excursion](http://tinyurl.com/bh18excursion)
 
